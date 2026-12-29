@@ -13,9 +13,7 @@
 
 <body>
 
-    <!-- Navigation -->
     <nav class="navbar">
-
         <h2>NOORUL ILM</h2>
 
         <ul>
@@ -23,30 +21,19 @@
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
-
     </nav>
 
-    <!-- Page Header -->
     <header class="page-header">
-
         <p class="small-heading">WE ARE HERE TO HELP</p>
-
         <h1>Contact Us</h1>
-
-        <p>
-            Have a question or suggestion?
-            We would love to hear from you.
-        </p>
-
+        <p>Have a question or suggestion?
+            We would love to hear from you.</p>
     </header>
 
     <main>
 
-        <!-- Introduction -->
         <section class="section">
-
             <p class="small-heading">GET IN TOUCH</p>
-
             <h2>We Would Love to Hear From You</h2>
 
             <p>
@@ -54,10 +41,8 @@
                 regarding our institute or educational resources,
                 please feel free to reach out to us.
             </p>
-
         </section>
 
-        <!-- Contact Information -->
         <section class="section">
 
             <h2>Contact Information</h2>
@@ -80,43 +65,70 @@
 
                 <article class="learning-card">
                     <h3>Address</h3>
-                    <p>
-                        Sultanur Bhawa,
-                        Noorullaha Road,
-                        Prayagraj, Uttar Pradesh
-                    </p>
+                    <p>Sultanur Bhawa</p>
                 </article>
 
             </div>
 
         </section>
 
-        <!-- Contact Form -->
         <section class="section">
 
-            <p class="small-heading">SEND US A MESSAGE</p>
+            <h2>Send Us a Message</h2>
 
-            <h2>Contact Form</h2>
+            <form
+                action="https://formsubmit.co/huzu.samad@gmail.com"
+                method="POST"
+                class="contact-form">
 
-           <form action="https://formsubmit.co/huzu.samad@gmail.com" method="POST" class="contact-form">
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New Message - NOORUL ILM"
+                >
 
-<input type="hidden" name="_subject" value="New Message - NOORUL ILM">
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
 
-<label for="name">Full Name</label>
-<input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
 
-<label for="email">Email Address</label>
-<input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <label for="subject">Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Enter your subject"
+                    required
+                >
 
-<label for="subject">Subject</label>
-<input type="text" id="subject" name="subject" placeholder="Enter your subject" required>
-               <label for="message">Your Message</label>
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
 
-<textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+                <button type="submit">
+                    Send Message
+                </button>
 
-<button type="submit">Send Message</button>
+            </form>
 
-</form>
             <p class="form-note">
                 Thank you for contacting NOORUL ILM.
                 We appreciate your message.
@@ -126,13 +138,10 @@
 
     </main>
 
-    <!-- Footer -->
     <footer>
-
         <p>
             &copy; 2026 NOORUL ILM. All Rights Reserved.
         </p>
-
     </footer>
 
 </body>
