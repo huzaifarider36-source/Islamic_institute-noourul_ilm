@@ -98,63 +98,25 @@
 
             <h2>Contact Form</h2>
 
-            <form
-                action="https://formsubmit.co/huzu.samad@gmail.com"
-                method="POST"
-                class="contact-form">
+           <form action="https://formsubmit.co/huzu.samad@gmail.com" method="POST" class="contact-form">
 
-                <label for="name">Full Name</label>
+<input type="hidden" name="_subject" value="New Message - NOORUL ILM">
 
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Enter your full name"
-                    required
-                >
+<label for="name">Full Name</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name" required>
 
-                <label for="email">Email Address</label>
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                >
+<label for="subject">Subject</label>
+<input type="text" id="subject" name="subject" placeholder="Enter your subject" required>
+               <label for="message">Your Message</label>
 
-                <label for="subject">Subject</label>
+<textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
 
-                <input
-                    type="text"
-                    id="subject"
-                    name="subject"
-                    placeholder="Enter your subject"
-                    required
-                >
+<button type="submit">Send Message</button>
 
-                <label for="message">Your Message</label>
-
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="6"
-                    placeholder="Write your message here..."
-                    required
-                ></textarea>
-
-                <input
-                    type="hidden"
-                    name="_subject"
-                    value="New Message - NOORUL ILM"
-                >
-
-                <button type="submit">
-                    Send Message
-                </button>
-
-            </form>
-
+</form>
             <p class="form-note">
                 Thank you for contacting NOORUL ILM.
                 We appreciate your message.
